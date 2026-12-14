@@ -6,13 +6,15 @@ description: >-
 
 # Appendix B: Runbooks and operations
 
+**Rehearsal versus operating baseline:** The Linux-hosted browser rehearsal ran without the Windows workstation after setup. It used bounded services and a disposable chat store; reboot persistence, approved storage, backups, restore, monitoring and rollback still require testing before a staff pilot. Use the [roadmap](../delivery/pilot-status-and-roadmap.md) to decide what to test next; keep tenant, host and credential details in SFSC's approved internal runbooks.
+
 ## B.1 Preflight and host assignments
 
 <details>
 
 <summary>Hardware inventory (Platform IT)</summary>
 
-Record each asset tag, exact CPU, GPU and VRAM, RAM, usable NVMe, NIC, PSU, cooling, firmware, console access and power protection. The i9/RTX 5070 desktop with 12 GB VRAM and 32 GB RAM is a planning scenario. Consider 64 GB RAM or more storage only after inventory and measurements.
+Record each asset tag, exact CPU, GPU and VRAM, RAM, usable NVMe, NIC, PSU, cooling, firmware, console access and power protection. Box 1's current configuration is documented in the solution overview; confirm the actual configuration of any additional machine separately. Consider 64 GB RAM or more storage only after inventory and measurements.
 
 </details>
 

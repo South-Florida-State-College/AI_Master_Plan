@@ -23,7 +23,7 @@ description: Terms used in the plan.
 | **LLM**                      | Large language model: an AI model that generates text from a prompt.                                                                                  |
 | **MFA / Conditional Access** | Multi-factor authentication and Entra rules that decide when and from where sign-in is allowed.                                                       |
 | **Ollama**                   | Open-source software that runs language models locally and serves them to the application.                                                            |
-| **Open WebUI**               | Open-source web chat application; the candidate user interface for the pilot.                                                                         |
+| **Open WebUI**               | Open-source web chat application; an alternative considered in the v0.7 baseline.                                                                         |
 | **p50 / p95**                | The median and 95th-percentile values of a measurement, such as response time.                                                                        |
 | **pgvector**                 | A PostgreSQL extension that stores embeddings for search.                                                                                             |
 | **Prompt injection**         | Text in an upload or source that tries to make the model ignore its instructions or misuse tools.                                                     |

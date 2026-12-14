@@ -6,6 +6,8 @@ description: >-
 
 # 10. Timeline and phases
 
+**Current checkpoint:** A Box 1 browser rehearsal passed for an allowed member. The week numbers below are planning estimates and have not started a formal staff pilot clock. First complete campus reachability, access denial and chat isolation, durable uptime and restore, public citations and load testing. Confirm the decision owner and dates before advancing. See [current work and dependencies](pilot-status-and-roadmap.md).
+
 Week 1 starts when approvals, equipment and named staff are in place. The plan allows four weeks for setup and validation (planning range two to four). If setup finishes early, later weeks move forward by up to two weeks; the 30-day pilot length does not change. Target start date: <mark style="background-color:yellow;">**\[start date TBD – sponsor to confirm]**</mark>. Figure 2 shows the same plan as a chart.
 
 **Table 10.** Roadmap

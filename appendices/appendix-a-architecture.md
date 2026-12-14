@@ -6,6 +6,8 @@ description: >-
 
 # Appendix A: Technical architecture
 
+**Current Box 1 reference (December 14):** The tested path is an authorized browser -> Cloudflare Access with SFSC Entra sign-in -> outbound tunnel -> LibreChat on Box 1 -> local Ollama 9B. LibreChat used a separate local MongoDB test store. The model API and database were not published. This is a temporary rehearsal; the diagrams below describe the planning baseline, not the live network, and do not approve a production access route. See the [rehearsal status and roadmap](../delivery/pilot-status-and-roadmap.md).
+
 ## A.1 Design requirements and validation status
 
 | Requirement (from the project discussions)   | Design response                                                                                                                                                                                                                                                                                 |
@@ -15,7 +17,7 @@ description: >-
 | **Personal and shared knowledge**            | Staff work within their private accounts. Public SFSC material can be shared; later, employee, student and department collections can be permission-scoped. Shared publication requires stewardship. Retrieval and reviewed updates improve answers.                                            |
 | **Hybrid capability with a local data rule** | The long-term platform can support approved cloud options for currently public material. Private material stays local. The local-only first staff release is the narrower delivery decision; cloud access, user-supplied access and autonomy remain later options.                              |
 | **Extensible and free-first**                | Aim for zero additional recurring pilot software cost. Keep the UI replaceable, plan documented APIs, and stage agents, grant research and institutional integrations. A standard-brand sandbox UI and a later SFSC-branded service are proposals subject to license review.                    |
-| **Validation status**                        | Ubuntu Server 24.04 LTS, Compose, Open WebUI, Ollama/Qwen and database options are proposed implementation choices. The cited guidance checks how those tools and controls work. SFSC still needs configuration review, host tests, data-owner approvals, funding and college policy decisions. |
+| **Validation status**                        | Ubuntu Server 24.04 LTS, LibreChat, a temporary MongoDB test store, and local Ollama 9B were exercised on Box 1. Durable deployment and the retrieval database remain design choices. The cited guidance checks how those tools and controls work. SFSC still needs configuration review, host tests, data-owner approvals, funding and college policy decisions. |
 
 ## A.2 Environments and release path
 
@@ -33,7 +35,7 @@ Figure 1 (Section 4) shows the two desktops and the controlled release path.
 
 **Sandbox path.** A separate deployment of the same baseline. Approved downloads and later source collection go through a controlled outbound path. Only public or fictional material is used. Pinned releases and reviewed knowledge packages move between environments.
 
-**UI proof of concept.** Start with Open WebUI in the sandbox. Score identity and revocation, isolation, accessibility, branding and license, extensibility and resource use. Consider LibreChat or AnythingLLM if the candidate fails a requirement, and a minimal custom UI if SFSC requires a single custom policy API. Verify upstream license terms before rebranding any interface \[29].
+**UI proof of concept.** Use the Box 1 LibreChat rehearsal as the starting point. Score identity and revocation, isolation, accessibility, branding and license, extensibility and resource use. Retain Open WebUI and AnythingLLM as alternatives, and a minimal custom UI if SFSC requires a single custom policy API. Verify upstream license terms before rebranding any interface \[29].
 
 **Authoritative checks.** Record the enforcing component for chat and history, upload and download, retrieval and citations, and publishing. In the native-UI pilot candidate, the application owns these decisions and Ollama serves inference only. Exercise each route as an ordinary user and test that backend services are unreachable from user networks. Disable unneeded sharing, plugins, external tools and provider passthrough.
 
