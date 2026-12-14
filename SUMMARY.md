@@ -13,6 +13,7 @@
   * [7. Records and public-records handling](governance-and-compliance/records.md)
   * [8. Governance, roles and approval path](governance-and-compliance/governance.md)
 * [Delivery](delivery/README.md)
+  * [Ask SFSC: rehearsal status and implementation plan](delivery/pilot-status-and-roadmap.md)
   * [9. Testing and acceptance gates](delivery/testing-and-gates.md)
   * [10. Timeline and phases](delivery/timeline.md)
   * [11. Costs](delivery/costs.md)

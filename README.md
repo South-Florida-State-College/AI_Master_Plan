@@ -7,7 +7,7 @@ description: >-
 # 📘 AI Master Plan
 
 {% hint style="warning" %}
-**Status: version 0.7, planning draft (December 8, 2026).** Internal planning draft for discussion and approval. Approval is required before any staff deployment. Prepared by Antonio James, SFSC Information Technology. The technical design has not yet been deployed or tested on SFSC equipment. Hardware, product versions, service entitlements and policy decisions still need verification.
+**Status: version 0.7, planning draft (December 8, 2026).** Internal planning draft for discussion and approval. Approval is required before any staff deployment. Prepared by Antonio James, SFSC Information Technology. This is the December 8 planning baseline. A December 14 Box 1 rehearsal subsequently verified protected off-campus sign-in and a response from a local model. See [Ask SFSC: rehearsal status and implementation plan](delivery/pilot-status-and-roadmap.md) for verified results and remaining gates. This is not approval to deploy to staff or students.
 {% endhint %}
 
 **SFSC AI: Enterprise AI Platform Master Plan.** A two-desktop staff pilot for cited SFSC answers, and a roadmap for college-wide use.

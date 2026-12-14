@@ -4,6 +4,8 @@ description: Evaluation set and sample size, and the launch gates for the staff 
 
 # 9. Testing and acceptance gates
 
+The December 14 rehearsal does not satisfy the formal gates below. The [current implementation plan](pilot-status-and-roadmap.md) tracks the remaining nonmember denial, two-user isolation, campus reachability, restart/recovery, public citation evaluation, and concurrent-user checks.
+
 Launch gates are checked before invitations at the end of week 4. Value is reviewed separately at day 30. Full procedures are in Appendix C.
 
 ## 9.1 Evaluation set and sample size

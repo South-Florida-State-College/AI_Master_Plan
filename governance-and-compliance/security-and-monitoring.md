@@ -6,6 +6,8 @@ description: >-
 
 # 6. Security, access and monitoring
 
+**Rehearsal exception:** A group-gated browser route was tested on Box 1 without publishing the database or model API. This does not change the campus/VPN decision baseline below. Treat any persistent off-campus access as a separately reviewed deployment decision. See the [current rehearsal status](../delivery/pilot-status-and-roadmap.md).
+
 * **Identity.** Each host has its own single-tenant Entra app registration with required assignment, the named pilot group, an exact HTTPS callback and approved MFA/Conditional Access \[40]. Nonmembers are denied. Removing a user ends an already-open session within an agreed maximum interval, timed on an open browser \[41].
 * **Roles and privilege.** Pilot user, knowledge steward, platform operator and security reviewer, with separate least-privilege service credentials. Administrator visibility into chats, logs, backups and file storage is documented and minimized. Incident access uses recorded, time-limited approvals.
 * **Isolation.** Chats and uploads are private to each account. Search, file links, history, exports and citations respect ownership. Only designated stewards can publish shared knowledge.

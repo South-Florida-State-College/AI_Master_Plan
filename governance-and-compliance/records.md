@@ -6,6 +6,8 @@ description: >-
 
 # 7. Records and public-records handling
 
+**Command Center prototype:** Use synthetic chats and events only. Before any live transcript retention, agree with the records, privacy, and security owners on notice, access roles, post-deletion handling, preservation, and disposal. Log authorized transcript reads and exports without including transcript content in operational logs. See the [implementation plan](../delivery/pilot-status-and-roadmap.md).
+
 {% hint style="info" %}
 **Official copies are not kept only on the pilot workstation**
 

@@ -6,6 +6,8 @@ description: >-
 
 # 1. Executive summary and decision requested
 
+**Development update:** The Box 1 internal rehearsal worked from a phone using Microsoft sign-in and a local model. The scope and approvals below remain the formal decision baseline. See the [current rehearsal status and implementation plan](../delivery/pilot-status-and-roadmap.md) for the remaining access, uptime, branding, and admin work.
+
 {% hint style="info" %}
 **Decision requested**
 
