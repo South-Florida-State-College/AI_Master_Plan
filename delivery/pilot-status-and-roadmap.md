@@ -22,7 +22,23 @@ Use fictional examples or approved public SFSC material only. Do not submit iden
 5. **Records design before real transcript capture.** Define which events and records are needed, the authoritative storage location, access and export controls, and the user notice. Treat user-visible deletion and any authorized preservation copy as separate policy decisions; prototype deletion, legal hold, redaction, authorized export, and disposal using synthetic data. Confirm these with the records, privacy, and security owners before collecting real transcripts or setting retention. Keep operational metrics free of prompt or response bodies. Do not enable indefinite or undisclosed retention.
 6. **Formal staff pilot and later work.** Preserve the existing institutional approval path and acceptance gates. Start with a small named staff group only after sign-off. Document approved URLs and certificates separately before any production deployment. Keep personal memory, internal knowledge collections, and agent features as separate approvals and tests; no automatic promotion of user chats to shared knowledge.
 
-### Baseline changes to reconcile
+## Later capabilities: scope and promotion rules
+
+These are separate build and approval tracks. They are not deployed capabilities or permission to collect transcripts.
+
+| Knowledge scope | Intended audience | How it changes |
+| --- | --- | --- |
+| Reviewed public SFSC knowledge | All approved app users | Index approved public material with authoritative URLs, source owners and effective or retrieval dates. Treat partner, news and social sources as discovery unless validated for the answer. |
+| Approved student guidance | Student users and explicitly authorized staff | Publish approved guidance only. No student records, grades, holds or individualized data. |
+| Approved faculty and staff guidance | Authorized staff and faculty only | Enforce a separate scope before retrieval; deny student access. |
+| Personal account context | Its owning user through normal chat and retrieval | Test optional memory for low-risk preferences. Never copy a private chat or learned preference into shared or other users' knowledge. Any authorized transcript review is a separate, audited administrative purpose. |
+
+- **Authorization:** Resolve identity and access before retrieval, not from the prompt. Use fictional data to verify permitted and denied access across users, roles, uploads, exports, and administrative tools.
+- **Freshness and promotion:** Prototype scheduled source checks and a review feed for additions, changes, stale sources and withdrawals. Start with weekly review and quicker checks for time-sensitive pages. A steward approves changes to shared knowledge. Private chats are not a source for that feed.
+- **Agent work:** Evaluate Hermes and OpenBot in separate, restricted Box 1 experiments. They are not established components of the live chat path. Start with a synthetic, narrowly scoped job and measure reliability and effects on interactive inference. Agents can propose reusable prompts or skills for review, but must not auto-publish skills or grant themselves tools, privileges, or schedules.
+- **Operator surfaces:** Keep the Command Center separate from normal chat. The current SSO test cohort can be used with fictional data; real transcript access requires a narrow reviewer role and approved notice, retention, and export rules.
+
+## Related plan sections
 
 - [Solution overview](../plan/solution-overview.md): LibreChat was the tested Box 1 choice; retain alternative products as options, not an implementation claim.
 - [Security and monitoring](../governance-and-compliance/security-and-monitoring.md): distinguish a controlled off-campus rehearsal from the separate production network decision.

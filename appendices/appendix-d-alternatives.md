@@ -28,7 +28,7 @@ Keep the first build reproducible and test one change at a time. Product names a
 
 **Figure 9.** Record each decision with the requirement, evidence, owner and review date.
 
-**User interface.** Start with Open WebUI in the sandbox; consider LibreChat or AnythingLLM if a requirement fails. A custom UI adds control but more maintenance. Compare Entra and revocation, route-level permissions, accessibility, customization terms and upkeep.
+**User interface.** LibreChat is the tested Box 1 starting point; retain Open WebUI and AnythingLLM as alternatives if a requirement fails. A custom UI adds control but more maintenance. Compare Entra and revocation, route-level permissions, accessibility, customization terms and upkeep.
 
 **Inference and retrieval.** Benchmark a pinned Qwen 3.5 9B candidate with Ollama on both PCs, plus the fallback models. Test a smaller build if needed. Compare llama.cpp when runtime footprint matters and vLLM later for server throughput. Validate application storage and local embedding choices before adding PostgreSQL/pgvector complexity.
 
